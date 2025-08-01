@@ -1,0 +1,153 @@
+body {
+    background-color: #EAF4FC;
+    font-family: sans-serif;
+}
+.extensions-title {
+    background-color: #EAF4FC;
+    border-radius: 25px;
+    margin: 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.button-group button {
+    background-color: white;
+    border: 1px solid #ee1809;
+    border-radius: 25px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 18px;
+}
+
+.button-group button:hover {
+    background-color: #ee1809;
+    transition: 0.15s;
+    color: white;
+    cursor: pointer;
+}
+
+.tools-grid {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tools {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.tool-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: #fff;
+}
+
+.tool-top {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.tool-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.tool-content {
+    flex: 1;
+}
+
+.tool-content h3 {
+    font-size: 20px;
+}
+
+.tool-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tool-card button {
+    align-self: flex-start;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 16px;
+}
+
+.tool-card button:hover {
+    background-color: #ee1809;
+    color: white;
+    transition: 0.15s;
+    cursor: pointer;
+}
+
+/* Toggle switch style */
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ddd;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.slider:before {
+  content: "";
+  position: absolute;
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.25s;
+}
+
+.toggle-switch input:checked + .slider {
+  background-color: #ee1809;
+}
+
+.toggle-switch input:checked + .slider:before {
+  transform: translateX(20px);
+}
+
+.attribution {
+    margin-top: 20px;
+    justify-self: center;
+}
